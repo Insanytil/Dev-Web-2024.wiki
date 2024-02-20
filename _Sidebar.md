@@ -5,7 +5,7 @@
 2. 
    [2.a Analyse des besoins](https://github.com/Insanytil/Dev-Web-2024/wiki/Analyse-des-besoins)
    - [Description du client](https://github.com/Insanytil/Dev-Web-2024/wiki/Analyse-des-besoins#1-description-du-client)
-   - [Description du projet](https://github.com/Insanytil/Dev-Web-2024/wiki/Analyse-des-besoins#1-description-du-client)
+   - [Description du projet](https://github.com/Insanytil/Dev-Web-2024/wiki/Analyse-des-besoins#2-description-du-projet)
 
    [2.b Backlog (Utilisateurs, Epics, US)](https://github.com/Insanytil/Dev-Web-2024/wiki/Epic-Us-Backlog)
 
