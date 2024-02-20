@@ -18,11 +18,11 @@
  
 ## 1.1 Présentation du client 
 
-Notre client est un étudiant en gestion à Mons, il à comme projet de gérer le développement d'une application pour son TFE.
+Notre client est un étudiant en gestion à Mons, il a comme projet de gérer le développement d'une application pour son TFE.
 
 ## 1.2 Contacts avec le client
 
-Nous contactons le client via une section "discussion client" dans discord et nous lui donnons accès au wiki github du projet pour que le client puisse voir en tant réelle l'avancée de l'équipe
+Nous contactons le client via une section "discussion client" dans discord et nous lui donnons accès au wiki github du projet pour que le client puisse voir en tant réel l'avancée de l'équipe
 
 ### 1.2.1 Organisation des interactions avec le client
 
@@ -45,7 +45,7 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 ## 2.2. Description du besoin 
 
-Le projet présenté ici est un projet passionant, le but de celui-ci est de proposer à une population le moyen de commander et communiquer avec les producteurs du coin au moyen d'un site web et d'une application téléphone. 
+Le projet présenté ici est un projet passionnant, le but de celui-ci est de proposer à une population le moyen de commander et communiquer avec les producteurs du coin au moyen d'un site web et d'une application téléphone. 
 
 ## 2.3. Solution imaginée avec le client 
 
