@@ -12,17 +12,19 @@ Verbiest Mateo | Correba | [Lien US] | [Lien US]
 
 ## Description du projet
 
-Notre client est Zach Talibi, un ami étudiant en gestion à Mons (FUCAM) qui fait un stage en indépendant dont le projet consiste en une plateforme web qui met en contact des producteurs locaux et des clients afin de proposer une sorte de marché version numérique.
-
+Notre client est Zachary Talibi, un ami étudiant en gestion à Mons (FUCAM) qui fait un stage en indépendant dans le cadre de l'incubateur UCL-FUCAM dont le projet consiste en une plateforme web qui met en contact des producteurs locaux et des clients afin de proposer une sorte de marché version numérique. 
+L'objectif ici n'est pas de proposer une plateforme d'e-commerce mais surtout de prôner le côté social et pousser les clients à se diriger directement chez ou vers les producteurs.    
+  
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
+* Backend : Angular
+* Frontend : Go
 * ... 
 
 ## Site du projet
 
 [Accès au site du projet](https://url_to_fill)
+[Accès au GitHub du projet](https://github.com/Insanytil/Dev-Web-2024)
 
 
 ## Liens vers les outils
