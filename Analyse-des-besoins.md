@@ -46,7 +46,6 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 ## 2.2. Description du besoin 
 
 Le projet présenté ici est un projet passionant, le but de celui-ci est de proposer à une population le moyen de commander et communiquer avec les producteurs du coin au moyen d'un site web et d'une application téléphone. 
-_[claire et complète + comment il se débrouille actuellement]_
 
 ## 2.3. Solution imaginée avec le client 
 
