@@ -12,7 +12,7 @@ Verbiest Mateo | Correba | [Lien US] | [Lien US]
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes, avec 1-3 maquettes principales pour illustrer.]
+Notre client est Zach Talibi, un ami étudiant en gestion à Mons (FUCAM) qui fait un stage en indépendant dont le projet consiste en une plateforme web qui met en contact des producteurs locaux et des clients afin de proposer une sorte de marché version numérique.
 
 ## Technologies choisies
 
