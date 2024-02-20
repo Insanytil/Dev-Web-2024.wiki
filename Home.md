@@ -30,7 +30,7 @@ L'objectif ici n'est pas de proposer une plateforme d'e-commerce mais surtout de
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
+* [Gestionnaire de tâches - GitHub Projects](https://github.com/users/Insanytil/projects/1)
 * [Gestionnaire de temps - Clockify](https://app.clockify.me/projects/65d4b5ca8cd0554765c03477/edit#tasks)
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://url_to_fill)
