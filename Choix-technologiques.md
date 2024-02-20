@@ -15,13 +15,15 @@ Go est un language avec un syntax minimaliste et vraiment simple ce qui le rends
 
 # 2. Backend : base de données
 
-[MySQL](https://www.mysql.com/) est un système de gestion de bases de données relationnelles SQL open source développé et supporté par Oracle.
+[MySQL](https://www.integrate.io/blog/postgresql-vs-mysql-which-one-is-better-for-your-use-case/#:~:text=MySQL%20is%20preferred%20for%20managing,preferred%20for%20read%2Donly%20operations.) est un système de gestion de bases de données relationnelles SQL open source développé et supporté par Oracle.
 
 ## 2.1 Justification du choix 
 
+MySQL fait partie de la librairie standard de go ce qui permet d'avoir une grande quantité de tutoriels et de documentation sur comment appeler la db depuis go. MySQL est plus léger et plus stable que PostgreSQL tout en étant plus adapté a la lecture comparé a PostgreSQL. Pour une application web comme la notre, la lecture est plus importante que la possibilité d'écrire continuellement dans la base de données.
+
 # 3. Frontend
 
-[Angular](https://www.integrate.io/blog/postgresql-vs-mysql-which-one-is-better-for-your-use-case/#:~:text=MySQL%20is%20preferred%20for%20managing,preferred%20for%20read%2Donly%20operations.) est un framework typescript développer par Google basé sur des composants pour la création d'applications web évolutives. Angular possède une collection de bibliothèques bien intégrées qui couvrent un large éventail de fonctionnalités, notamment le routage, la gestion des formulaires, la communication client-serveur, etc. Il possède aussi une suite d'outils de développement pour vous aider à développer, construire, tester et mettre à jour votre code.
+[Angular](https://radixweb.com/blog/react-vs-angular) est un framework typescript développer par Google basé sur des composants pour la création d'applications web évolutives. Angular possède une collection de bibliothèques bien intégrées qui couvrent un large éventail de fonctionnalités, notamment le routage, la gestion des formulaires, la communication client-serveur, etc. Il possède aussi une suite d'outils de développement pour vous aider à développer, construire, tester et mettre à jour votre code.
 
 ## 3.1 Justification du choix 
 
