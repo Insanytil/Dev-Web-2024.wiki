@@ -11,7 +11,7 @@ Comme technologie backend nous avons choisi de développer notre API en [Go](htt
 
 ## 1.1 Justification du choix 
 
-Go est un language avec un syntax minimaliste et vraiment simple ce qui le rends facile a comprendre et surtout a apprendre. A différence de node.js, go a été développer avec le parallélisme inclus directement dans le language ce qui le permet d'effectuer plusieurs tâches en même temps. Go possède aussi une très grande quantité de librairie standard qui permet de développer rapidement des applications complex. Un autre avantage de go comparé a node.js est que go n'a pas besoin d'installer un package manager appart vu que le language gère lui même tous ce qu'il a besoin pour s'éxecuter et en plus go possède une documentation très complète et plein de tutoriel officiel pour le développement d'application comme les application web.
+Go est un langage avec une syntaxe minimaliste et vraiment simple ce qui le rend facile à comprendre et surtout à apprendre. A la différence de node.js, go a été développé avec le parallélisme inclus directement dans le langage ce qui lui permet d'effectuer plusieurs tâches en même temps. Go possède aussi une très grande quantité de librairies standards qui permettent de développer rapidement des applications complexes. Un autre avantage de go comparé à node.js est que go n'a pas besoin d'installer un package manager à part vu que le langage gère lui même tous ce qu'il a besoin pour s'exécuter et en plus go possède une documentation très complète et plein de tutoriels officiels pour le développement d'application comme les application web.
 
 # 2. Backend : base de données
 
