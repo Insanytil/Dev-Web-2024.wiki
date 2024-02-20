@@ -6,30 +6,26 @@
 
 # 1. Backend
 
-**[Technologies choisies avec justification]**
+Comme technologie backend nous avons choisi de développer notre API en [Go](https://decode.agency/article/golang-vs-node/). Go est un language de programmation compilé et concurrent inspiré de C et Pascal développer par Google.
+
 
 ## 1.1 Justification du choix 
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
-
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+Go est un language avec un syntax minimaliste et vraiment simple ce qui le rends facile a comprendre et surtout a apprendre. A différence de node.js, go a été développer avec le parallélisme inclus directement dans le language ce qui le permet d'effectuer plusieurs tâches en même temps. Go possède aussi une très grande quantité de librairie standard qui permet de développer rapidement des applications complex. Un autre avantage de go comparé a node.js est que go n'a pas besoin d'installer un package manager appart vu que le language gère lui même tous ce qu'il a besoin pour s'éxecuter et en plus go possède une documentation très complète et plein de tutoriel officiel pour le développement d'application comme les application web.
 
 # 2. Backend : base de données
 
-**[Technologies choisies avec justification]**
+[MySQL](https://www.mysql.com/) est un système de gestion de bases de données relationnelles SQL open source développé et supporté par Oracle.
 
 ## 2.1 Justification du choix 
 
 # 3. Frontend
 
-**[Technologies choisies avec justification]**
+[Angular](https://www.integrate.io/blog/postgresql-vs-mysql-which-one-is-better-for-your-use-case/#:~:text=MySQL%20is%20preferred%20for%20managing,preferred%20for%20read%2Donly%20operations.) est un framework typescript développer par Google basé sur des composants pour la création d'applications web évolutives. Angular possède une collection de bibliothèques bien intégrées qui couvrent un large éventail de fonctionnalités, notamment le routage, la gestion des formulaires, la communication client-serveur, etc. Il possède aussi une suite d'outils de développement pour vous aider à développer, construire, tester et mettre à jour votre code.
 
 ## 3.1 Justification du choix 
 
+Angular permet de développer une application avec un code bien structuré et permet un travail d'équipe eficaces grâce au format commun du code a tous les projets Angular. Angular est mieux pour développer des applications a page unique alors que react est meilleur pour développer des composant interactif pour une application web.
 
 # 4. Autres choix
 
