@@ -19,6 +19,7 @@ L'objectif ici n'est pas de proposer une plateforme d'e-commerce mais surtout de
 
 * Backend : Angular
 * Frontend : Go
+* DB : MySQL
 * ... 
 
 ## Site du projet
