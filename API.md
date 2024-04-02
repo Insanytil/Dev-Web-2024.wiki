@@ -14,8 +14,43 @@
 
 ```
 ## 1. Choix de conception pour l'API
-
+Nous avons choisie d'identifier les appels de l'api par un /api avant le reste de la route. Le /suivant définit le groupe de tâches que cette routes permet de réaliser (/api/auth est le groupe des services d'authentification). Une fois le groupes de tâches définit, le reste de la route permet de choisir la méthode spécifique choisie (/api/auth/signup permet de créer un compte utilisateur). Toutes la documentation de l'api est directement disponible en appelant la route /swagger/index.html de l'api et permet de directement tester les différentes routes.
+  
 ## 2. Documentation de l'API
-_Lien vers la doc, ou directement la documentation_
+### Auth
+* GET /api/auth/authenticate
+    * Description: Validate user token
+    * Success: 200 USER AUTHENTICATED
+    * Failure: 401 UNAUTHORIZED
+* Example:  
+  
+![image](https://github.com/Insanytil/Dev-Web-2024/assets/132346999/400197a2-58cc-48d8-907e-fd22d514309f)  
+  
+![image](https://github.com/Insanytil/Dev-Web-2024/assets/132346999/09c514b7-b814-4de7-ab17-72cb4e09dc95)
+
+* POST /api/auth/login
+    * Description: Send username and password to receive a token in a cookie
+    * Parameters: User info in the body of the request  
+![image](https://github.com/Insanytil/Dev-Web-2024/assets/132346999/b9dfe1e5-e300-496d-abd3-2ce03d45cd71)  
+    * Success: 200 USER AUTHENTICATED
+    * Failure: 400 INVALID REQUEST
+    * Failure: 500 INTERNAL SERVER ERRROR
+* Example:  
+  
+![image](https://github.com/Insanytil/Dev-Web-2024/assets/132346999/0ff138ad-e646-4060-a8c1-c190a76bb293)  
+  
+![image](https://github.com/Insanytil/Dev-Web-2024/assets/132346999/bd377c5e-8f83-4520-8c0c-8a6c1087612c)
+
+* POST /api/auth/signup
+    * Description: Send user data to create a new user
+    * Parameters: User info in the body of the request  
+![image](https://github.com/Insanytil/Dev-Web-2024/assets/132346999/b9dfe1e5-e300-496d-abd3-2ce03d45cd71)  
+    * Success: 201 USER CREATED
+    * Failure: 400 INVALID REQUEST
+    * Failure: 500 INTERNAL SERVER ERRROR
+    * Example:  
+  
+![image](https://github.com/Insanytil/Dev-Web-2024/assets/132346999/e40a91fd-3c92-4c8c-852b-c51f66e5020f)
 
 ## 3. Outils utilisés pour développer et tester l'API 
+* [swaggo](https://github.com/swaggo/swag) (version de swagger pour golang)
