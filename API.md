@@ -14,7 +14,7 @@
 
 ```
 ## 1. Choix de conception pour l'API
-Nous avons choisie d'identifier les appels de l'api par un /api avant le reste de la route. Le /suivant définit le groupe de tâches que cette routes permet de réaliser (/api/auth est le groupe des services d'authentification). Une fois le groupes de tâches définit, le reste de la route permet de choisir la méthode spécifique choisie (/api/auth/signup permet de créer un compte utilisateur). Toutes la documentation de l'api est directement disponible en appelant la route /swagger/index.html de l'api et permet de directement tester les différentes routes.
+Nous avons choisi d'identifier les appels de l'api par une route principale "api" avant le reste de la route. Les routes suivantes définissent le groupe de tâches que cette route gère ("/api/auth" est la route qui gère les services d'authentification). Une fois le groupe de tâches défini, le reste de la route désigne la méthode spécifique choisie ("/api/auth/signup" permet de s'inscrire et donc de créer un compte utilisateur). Toute la documentation de l'api est directement disponible en appelant la route "/swagger/index.html". La documentation, géré via swagger, permet de directement tester les différentes routes.
   
 ## 2. Documentation de l'API
 ### Auth
