@@ -18,38 +18,49 @@
  
 ## 1.1 Présentation du client 
 
-Notre client est un étudiant en gestion à Mons, il a comme projet de gérer le développement d'une application pour son TFE.
+Notre client est un étudiant en gestion à Mons à la FUCAM, il a comme projet de gérer le développement d'une application pour son stage. Il est très concerné et cherche à le pousser, à terme, comme base d'une jeune entreprise au sein d'un incubateur. 
 
 ## 1.2 Contacts avec le client
 
-Nous contactons le client via une section "discussion client" dans discord et nous lui donnons accès au wiki github du projet pour que le client puisse voir en tant réel l'avancée de l'équipe
+Nous contactons le client via une section "discussion client" dans notre serveur Discord au rythme d'une fois toutes les 2 semaines. Nous lui donnons accès au wiki Github du projet pour que le client puisse voir en tant réel l'avancée de l'équipe.  
+Le client est aussi disponible par message en cas de demande à très court-terme / urgentes.  
+Le client est très concerné dans l'évolution du projet.
 
 ### 1.2.1 Organisation des interactions avec le client
+Nous avons, en moyenne, une réunion toutes les 2 semaines avec le client. En cas d'urgence, celui-ci est disponible via sa messagerie personnelle. Il répond assez vite.
 
 ### 1.2.2 Compte-rendu de tous les contacts avec le client
  
 _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
 
 
-| Date         | Eléments discutés     | Feedback du client |
-|--------------|-----------------------|--------------------|
-|              |                       |                    |
-|              |                       |                    |
-|              |                       |                    |
+| Date         | Eléments discutés            | Feedback du client        |
+|--------------|------------------------------|---------------------------|
+| 21/02/04     | Cahier des charges           | En accord avec l'équipe   |
+| 27/02/04     | Visuel et Maquettes          | En accord avec l'équipe   |
+| 02/03/24     | Cahier des charges : données | Explication avec l'équipe |
 
 
 # 2. Description du Projet
 
 
 ## 2.1 Contexte
+**LocalEat** est le projet de Zachary Talibi, étudiant en gestion à la FUCAM Mons. Il tire son projet de son stage en indépendant qu'il souhaiterait, à terme, pousser en tant que jeune entreprise dans un incubateur.  
+  
+Son envie avec ce projet est de pousser le commerce local et le contact social entre producteurs locaux et potentiels clients.
 
 ## 2.2. Description du besoin 
 
-Le projet présenté ici est un projet passionnant, le but de celui-ci est de proposer à une population le moyen de commander et communiquer avec les producteurs du coin au moyen d'un site web et d'une application téléphone. 
+L'objectif est la création d'une plateforme web qui permettrait aux utilisateurs du site de voir les produits des producteurs proches géographiquement d'eux. Si ceux-ci les intéressent, alors la plateforme leur fournira via un tracé GPS un moyen d'aller voir directement les producteurs.  
+  
+Il est important de considérer que l'objectif est le contact direct et non via un chat web ou une discussion téléphonique car ca nécessiterait trop de travail supplémentaire aux producteurs locaux.  
+De plus, il est important de comprendre que la plateforme est plus une plateforme social qu'une vitrine d'e-commerce. L'objectif est d'amener au contact social.
 
 ## 2.3. Solution imaginée avec le client 
 
-_[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
+_[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_  
+  
+La solution imaginée avec le client est un site web.
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
 _En quoi est-ce que développer votre projet a de la valeur et répond spécifiquement aux besoins du client ?_
