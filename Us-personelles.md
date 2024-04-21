@@ -29,6 +29,12 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 
 # 1. Liste des US personnelles par étudiant avec les liens pour y accéder
 
+## Mateo Verbiest
+
+* [US1 : En tant qu'utilisateur, je souhaite pouvoir m'inscrire depuis la page web afin d'accéder à l'application](https://github.com/Insanytil/Dev-Web-2024/wiki/Epic-Us-Backlog#us1--en-tant-quutilisateur-je-souhaite-pouvoir-minscrire-depuis-la-page-web-afin-dacc%C3%A9der-%C3%A0-lapplication)
+* [US2 : En tant qu'utilisateur, je souhaite pouvoir me connecter depuis la page web afin d'accéder à mon compte](https://github.com/Insanytil/Dev-Web-2024/wiki/Epic-Us-Backlog#us2--en-tant-quutilisateur-je-souhaite-pouvoir-me-connecter-depuis-la-page-web-afin-dacc%C3%A9der-%C3%A0-mon-compte)
+* [US3 : En tant qu'utilisateur, je souhaite pouvoir réinitialiser mon mot de passe depuis la page web si je l'oublie](https://github.com/Insanytil/Dev-Web-2024/wiki/Epic-Us-Backlog#us3--en-tant-quutilisateur-je-souhaite-pouvoir-r%C3%A9initialiser-mon-mot-de-passe-depuis-la-page-web-si-je-loublie)
+
 
 
 
