@@ -23,27 +23,51 @@ ASPECTS LEGAUX
 
 ## 1.1 Biens à protéger
 
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code, 
-- la DB
-- et le serveur. ]
+Les principaux biens à protéger dans l'application "local_eat" sont :
+
+- Le serveur : Pour assurer la disponibilité de l'application et permettre aux utilisateurs d'y accéder.
+- La base de données : Pour garantir l'intégrité des données stockées et éviter toute altération non autorisée.
+- Le code source : Pour assurer le bon fonctionnement de l'application et éviter toute manipulation malveillante.
 
 ## 1.2 Risques
 
-[Pour chaque élément, indiquez : 
-  - quelles menaces risquent de l'impacter, 
-  - avec quelle probabilité 
-  - et quel impact de l'attaque qui résulterait de cette menace.  
+### Serveur :
+- Menaces : DDoS, XSS, failles cryptographiques.
+- Probabilité : DDoS pourrait être hautement probable, XSS et failles cryptographiques moins probables.
+- Impact : Un DDoS entraînerait une interruption totale du service, tandis que les attaques XSS et les failles cryptographiques pourraient compromettre l'intégrité et la confidentialité des données.
 
-Classez ces menaces en fonction du risque.]
+### Base de données :
+- Menaces : Injection SQL.
+- Probabilité : Moyenne à haute.
+- Impact : L'injection SQL pourrait entraîner la divulgation ou la modification non autorisée des données sensibles.
+
+### Code source :
+- Menaces : Injection de code malveillant.
+- Probabilité : Faible à moyenne.
+- Impact : L'injection de code malveillant pourrait entraîner des failles de sécurité dans l'application et potentiellement compromettre les données.
 
 ## 1.3 Contre-mesures
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
+### Serveur :
+- Mise en place d'une protection contre les DDoS avec des services spécialisés ou des pare-feu.
+- Utilisation de HTTPS pour chiffrer la communication entre le serveur et les clients.
+- Configuration de pare-feu pour limiter l'accès au serveur aux seules connexions nécessaires.
+
+### Base de données :
+- Utilisation de requêtes paramétrées dans l'API Golang pour éviter les injections SQL.
+- Configuration stricte des autorisations d'accès à la base de données pour limiter l'accès aux seules opérations nécessaires.
+
+### Code source :
+- Utilisation de CSP pour limiter les risques de XSS côté frontend.
+- Mise en œuvre de validations côté client pour prévenir les injections de code malveillant.
+- Application régulière des correctifs de sécurité et des mises à jour pour maintenir le code source à jour.
 
 ## 1.4 Suivi de la sécurisation
 
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? Quel est votre interprétation des résultats et quelles mesures ont alors été mises en place ?]
+- Mise en place d'un système de logs pour surveiller les activités suspectes et les tentatives d'accès non autorisées.
+- Réalisation de tests réguliers de pénétration pour détecter les failles de sécurité potentielles.
+- Surveillance active des mises à jour de sécurité et application rapide des correctifs nécessaires.
+- Mise en place de procédures de réponse aux incidents en cas de compromission de la sécurité.
 
 ## 1.5 Diagramme de flux de données
 
