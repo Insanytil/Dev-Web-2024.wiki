@@ -73,7 +73,7 @@ Fournir également avant d'implémenter :
 - une découpe en **tâches techniques** avec les infos nécessaires à l'implémentation, notamment les dépendances techniques de la US : prérequis, endpoints API, tables de la DB, librairies utilisées, 
 - la **complexité/durée** estimée, pour aider à planifier le développement et pour comparer par la suite avec l'effort réellement apporté
 
-## US1 : En tant qu'utilisateur, je souhaite pouvoir m'inscrire depuis la page web afin d'accéder à l'application.
+## US1 : En tant qu'utilisateur, je souhaite pouvoir m'inscrire depuis la page web afin d'accéder à l'application
 
 - **Lien vers l'épic** : [Gestion de l'authentification des utilisateurs](https://github.com/Insanytil/Dev-Web-2024/wiki/Epic-Us-Backlog#21-gestion-de-lauthentification-des-utilisateurs)
 - **Code unique** : US1
@@ -86,7 +86,7 @@ Fournir également avant d'implémenter :
   - L'API enregistre les informations dans la base de données.
   - Un message de confirmation est affiché si l'inscription est réussie.
 
-## US2 : En tant qu'utilisateur, je souhaite pouvoir me connecter depuis la page web afin d'accéder à mon compte.
+## US2 : En tant qu'utilisateur, je souhaite pouvoir me connecter depuis la page web afin d'accéder à mon compte
 
 - **Lien vers l'épic** : [Gestion de l'authentification des utilisateurs](https://github.com/Insanytil/Dev-Web-2024/wiki/Epic-Us-Backlog#21-gestion-de-lauthentification-des-utilisateurs)
 - **Code unique** : US2
@@ -100,7 +100,7 @@ Fournir également avant d'implémenter :
   - L'utilisateur est redirigé vers la page principale de l'application web si l'authentification est réussie.
   - Un message d'erreur est affiché en cas de saisie incorrecte.
 
-## US3 : En tant qu'utilisateur, je souhaite pouvoir réinitialiser mon mot de passe depuis la page web si je l'oublie.
+## US3 : En tant qu'utilisateur, je souhaite pouvoir réinitialiser mon mot de passe depuis la page web si je l'oublie
 
 - **Lien vers l'épic** : [Gestion de l'authentification des utilisateurs](https://github.com/Insanytil/Dev-Web-2024/wiki/Epic-Us-Backlog#21-gestion-de-lauthentification-des-utilisateurs)
 - **Code unique** : US3
