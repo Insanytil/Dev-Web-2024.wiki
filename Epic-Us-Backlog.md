@@ -72,3 +72,43 @@ Pour rappel, une US analysée comporte :
 Fournir également avant d'implémenter : 
 - une découpe en **tâches techniques** avec les infos nécessaires à l'implémentation, notamment les dépendances techniques de la US : prérequis, endpoints API, tables de la DB, librairies utilisées, 
 - la **complexité/durée** estimée, pour aider à planifier le développement et pour comparer par la suite avec l'effort réellement apporté
+
+## US1 : En tant qu'utilisateur, je souhaite pouvoir m'inscrire depuis la page web afin d'accéder à l'application.
+
+- **Lien vers l'épic** : [Gestion de l'authentification des utilisateurs](https://github.com/Insanytil/Dev-Web-2024/wiki/Epic-Us-Backlog#21-gestion-de-lauthentification-des-utilisateurs)
+- **Code unique** : US1
+- **Valeur pour le client** : Permet aux utilisateurs de créer un compte et d'accéder aux fonctionnalités de l'application via l'interface web.
+- **Description** : L'utilisateur peut accéder à la page d'inscription depuis l'écran d'accueil de l'application web. Après avoir fourni un nom d'utilisateur, une adresse e-mail et un mot de passe, les informations sont envoyées à l'API pour enregistrement dans la base de données.
+- **Critères d'acceptation** :
+  - L'utilisateur peut accéder à la page d'inscription depuis l'écran d'accueil de l'application web.
+  - L'utilisateur doit fournir un nom d'utilisateur, une adresse e-mail valide et un mot de passe.
+  - Les informations d'inscription sont envoyées à l'API via une requête HTTP POST.
+  - L'API enregistre les informations dans la base de données.
+  - Un message de confirmation est affiché si l'inscription est réussie.
+
+## US2 : En tant qu'utilisateur, je souhaite pouvoir me connecter depuis la page web afin d'accéder à mon compte.
+
+- **Lien vers l'épic** : [Gestion de l'authentification des utilisateurs](https://github.com/Insanytil/Dev-Web-2024/wiki/Epic-Us-Backlog#21-gestion-de-lauthentification-des-utilisateurs)
+- **Code unique** : US2
+- **Valeur pour le client** : Permet aux utilisateurs enregistrés d'accéder à leur compte et aux fonctionnalités associées via l'interface web.
+- **Description** : L'utilisateur peut accéder à la page de connexion depuis l'écran d'accueil de l'application web. Après avoir saisi son nom d'utilisateur (ou adresse e-mail) et son mot de passe, les informations sont envoyées à l'API pour authentification.
+- **Critères d'acceptation** :
+  - L'utilisateur peut accéder à la page de connexion depuis l'écran d'accueil de l'application web.
+  - L'utilisateur doit saisir son nom d'utilisateur (ou adresse e-mail) et son mot de passe.
+  - Les informations de connexion sont envoyées à l'API via une requête HTTP POST.
+  - L'API authentifie l'utilisateur en vérifiant les informations dans la base de données.
+  - L'utilisateur est redirigé vers la page principale de l'application web si l'authentification est réussie.
+  - Un message d'erreur est affiché en cas de saisie incorrecte.
+
+## US3 : En tant qu'utilisateur, je souhaite pouvoir réinitialiser mon mot de passe depuis la page web si je l'oublie.
+
+- **Lien vers l'épic** : [Gestion de l'authentification des utilisateurs](https://github.com/Insanytil/Dev-Web-2024/wiki/Epic-Us-Backlog#21-gestion-de-lauthentification-des-utilisateurs)
+- **Code unique** : US3
+- **Valeur pour le client** : Permet aux utilisateurs de récupérer l'accès à leur compte en cas d'oubli de mot de passe via l'interface web.
+- **Description** : L'utilisateur peut accéder à la page de réinitialisation de mot de passe depuis l'écran de connexion de l'application web. Après avoir saisi son adresse e-mail, les informations sont envoyées à l'API qui envoie un e-mail de réinitialisation contenant un lien sécurisé pour choisir un nouveau mot de passe.
+- **Critères d'acceptation** :
+  - L'utilisateur peut accéder à la page de réinitialisation de mot de passe depuis l'écran de connexion de l'application web.
+  - L'utilisateur doit saisir son adresse e-mail.
+  - Les informations de réinitialisation sont envoyées à l'API via une requête HTTP POST.
+  - L'API envoie un e-mail de réinitialisation à l'adresse saisie, contenant un lien sécurisé pour choisir un nouveau mot de passe.
+  - Le lien de réinitialisation redirige l'utilisateur vers la page de modification de mot de passe.
