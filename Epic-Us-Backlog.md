@@ -21,6 +21,39 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
 
+## 2.1 Gestion de l'authentification des utilisateurs
+
+### 2.1.1 Description
+En tant qu'utilisateur de l'application "local eat", je veux pouvoir m'authentifier de manière sécurisée afin d'accéder aux fonctionnalités de l'application, notamment la recherche de produits locaux, la gestion de mes favoris et la communication avec les producteurs.
+
+### 2.1.2 Tâches incluses
+
+#### 1. Mise en place de l'interface utilisateur pour l'authentification
+- Créer une page de connexion où les utilisateurs pourront saisir leur nom d'utilisateur (ou adresse e-mail) et leur mot de passe.
+- Concevoir une page d'inscription permettant aux nouveaux utilisateurs de créer un compte en fournissant un nom d'utilisateur, une adresse e-mail et un mot de passe.
+
+#### 2. Implémentation de la logique d'authentification côté front-end
+- Intégrer la validation des données saisies par les utilisateurs lors de la connexion et de l'inscription.
+- Afficher des messages d'erreur pertinents en cas de saisie incorrecte ou de compte inexistant.
+
+#### 3. Développement de l'API REST pour gérer l'authentification
+- Mettre en place des endpoints permettant l'inscription et la connexion des utilisateurs.
+- Assurer la sécurité des données en utilisant des méthodes d'encryption basiques pour stocker les mots de passe des utilisateurs dans la base de données MySQL.
+
+#### 4. Gestion des sessions utilisateur
+- Générer et envoyer un cookie "token" sécurisé aux utilisateurs lorsqu'ils se connectent avec succès.
+- Configurer une durée de validité limitée pour les sessions afin de garantir la sécurité et la confidentialité des utilisateurs.
+
+#### 5. Intégration de fonctionnalités supplémentaires pour les comptes producteurs
+- Permettre aux utilisateurs de passer du statut de client standard à celui de producteur en fournissant des informations supplémentaires telles que leur adresse, leur nom et leur numéro de contact.
+- Ajouter des fonctionnalités permettant aux producteurs de gérer différentes entreprises de produits locaux, notamment la gestion des produits, des commandes et des informations de contact.
+
+### 2.1.3 Critères d'acceptation
+- Les utilisateurs peuvent s'inscrire et se connecter avec succès à l'application en utilisant un nom d'utilisateur (ou une adresse e-mail) et un mot de passe.
+- Les sessions utilisateur sont gérées de manière sécurisée à l'aide de cookies "token" avec une durée de validité limitée.
+- Les données d'authentification sont stockées de manière sécurisée dans la base de données MySQL.
+- Les fonctionnalités supplémentaires pour les comptes producteurs sont correctement intégrées et fonctionnelles.
+
 
 # 3. User Stories
 
