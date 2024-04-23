@@ -5,9 +5,9 @@
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
 Huybrechts Louis | Nini1551 | [Lien US] | [Lien US] 
-Vleminckx Sebastien | Sebiche09 | [Lien US] | [Lien US] 
+Vleminckx Sebastien | Sebiche09 | [Lien US] | US1, US2  
 Vervaeren Lucien | Insanytil | [Lien US] | [Lien US] 
-Verbiest Mateo | Correba | [Lien US] | [Lien US] 
+Verbiest Mateo | Correba | US1, US2, US3 | US1, US2 
 
 
 ## Description du projet
