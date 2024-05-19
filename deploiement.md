@@ -11,11 +11,21 @@
 
 ## 1. Choix du serveur d'hébergement
 
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
+**Frontend :**
+
+Notre frontend, une application web développée en Angular, est déployée en utilisant Nginx comme serveur web. Nginx joue le rôle de reverse-proxy, routant le trafic HTTP et HTTPS vers notre application Angular. Pour garantir une connexion sécurisée, nous avons intégré un conteneur Certbot dédié à la génération et au renouvellement automatique des certificats SSL/TLS.
+
+L'ensemble de notre déploiement frontend est encapsulé dans des conteneurs Docker, ce qui facilite la gestion et la mise à l'échelle de notre infrastructure. En outre, l'utilisation de Docker nous permet de maintenir un environnement de développement et de production cohérent, ce qui simplifie les déploiements successifs et les mises à jour de notre application.
+
+Ainsi, en combinant l'utilisation de Docker avec un VPS et des outils comme Nginx et Certbot, nous avons pu déployer notre projet de manière efficace, en assurant la disponibilité, la sécurité et les performances nécessaires pour répondre aux besoins de nos utilisateurs.
 
 ## 2. Choix du serveur d'hébergement
 
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
+**Backend :**
+
+Pour héberger notre backend, développé en Golang, ainsi que notre base de données MySQL, nous avons opté pour l'utilisation d'un VPS. Cette décision nous donne un contrôle total sur le déploiement et la configuration de notre infrastructure backend. Afin de garantir une gestion efficace des ressources et une isolation des services, nous avons choisi d'utiliser Docker.
+
+En utilisant Docker, nous avons créé des conteneurs distincts pour notre application backend et notre base de données. Le conteneur Golang héberge notre API et traite toutes les requêtes provenant de notre application frontend via le serveur Nginx. Ce conteneur est également connecté à notre base de données MySQL pour la gestion des données.
 
 ## 3. Technique de déploiement
 
