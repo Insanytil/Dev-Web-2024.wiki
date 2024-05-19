@@ -31,6 +31,9 @@ En utilisant Docker, nous avons créé des conteneurs distincts pour notre appli
 
 [Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
 
+<img width="1200" src="https://github.com/Insanytil/Dev-Web-2024/assets/132346999/a401a73f-d507-4b6d-b759-2061d1c107c8">
+
+
 ## 4. Automatisation (CI/CD)
 
 
