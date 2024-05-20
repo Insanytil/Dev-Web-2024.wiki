@@ -244,7 +244,13 @@ Ces tests end-to-end ont été mis en place par Mateo Verbiest, dans le cadre du
 
 # 3. Rapport de test et interprétation
 
+Les tests effectués ont été essentiels pour garantir la qualité et la fiabilité des fonctionnalités de connexion et d'inscription de l'application. Les tests unitaires, réalisés avec Jasmine et Karma, ont permis de valider le bon fonctionnement des composants Angular, couvrant une grande partie du code et détectant rapidement les erreurs de logique et de comportement.
 
+Les tests d'intégration, réalisés avec des bibliothèques Golang, ont assuré la cohérence et la fiabilité des principales fonctionnalités de l'API, mettant en lumière les interactions entre les différents composants de l'application et validant l'intégrité du système dans son ensemble.
+
+Quant aux tests end-to-end, réalisés avec Cypress, ils ont offert une validation complète des flux utilisateur, en simulant les actions réelles de l'utilisateur depuis la saisie des informations jusqu'à la navigation finale. Ils ont ainsi garanti une expérience utilisateur fluide et sans erreur, en testant les interactions réelles avec l'interface web.
+
+Dans l'ensemble, ces différents types de tests ont travaillé en synergie pour assurer la qualité et la robustesse des fonctionnalités de connexion et d'inscription de l'application, offrant ainsi une assurance accrue quant à la fiabilité du système dans son ensemble.
 
 # 4. Tests individuels (a priori pour US personnelles)
 
