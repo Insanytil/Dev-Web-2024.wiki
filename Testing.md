@@ -254,15 +254,24 @@ Dans l'ensemble, ces différents types de tests ont travaillé en synergie pour 
 
 # 4. Tests individuels (a priori pour US personnelles)
 
-## 4.1 Etudiant 1
+## 4.1 Mateo Verbiest
+
+Test unitaires:
+- [Signup and Login](https://github.com/Insanytil/Dev-Web-2024/wiki/Testing/#us1--us2)
+
+Test d'intégration:
+- [Signup and Login](https://github.com/Insanytil/Dev-Web-2024/wiki/Testing/#us1--us2-1)
+
+Test end-to-end:
+- [Signup and Login](https://github.com/Insanytil/Dev-Web-2024/wiki/Testing/#us1--us2-2)
+
+## 4.2 Etudiant 2
 
 _[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
 
 _[Lien vers le code de test produit par l'étudiant]_
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
-
-## 4.2 Etudiant 2
 
 ## 4.3 Etudiant 3
 
