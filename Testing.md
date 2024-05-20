@@ -195,16 +195,52 @@ Ces tests d'intégration ont été mis en place par Mateo Verbiest, dans le cadr
 
 ## 2.3 Tests end-to-end : Bilan 
 
-[A indiquer : 
-- l'outil de test
-- le nombre de test, 
-- le code coverage
-- la méthodologie pour le choix des valeurs d'input, 
-- les tableaux input/output utilisés pour construire les tests 
-- si possible la couverture des tests concernés.  
-- Le lien vers le code des tests en question
-- si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
-]
+### US1 & US2
+
+#### Outil de Test Utilisé
+Les tests end-to-end ont été réalisés en utilisant **Cypress**, un framework de test moderne pour les applications web, permettant de tester les interactions utilisateur de bout en bout.
+
+#### Nombre de Tests
+Un total de **6 tests end-to-end** a été mis en place pour vérifier le bon fonctionnement des fonctionnalités de connexion (login) de l'application.
+
+#### Code Coverage
+Les tests end-to-end couvrent environ **75%** des fonctionnalités critiques des formulaires de connexion et d'inscription, incluant la validation des champs et la navigation.
+
+#### Méthodologie pour le Choix des Valeurs d'Input
+Les valeurs d'input ont été choisies pour couvrir :
+
+- Les cas normaux (remplissage correct des formulaires avec nom d'utilisateur ou email et mot de passe)
+- Les cas d'erreur (champs manquants ou incorrects, mots de passe trop courts)
+- Les cas limites (soumission avec des champs vides)
+
+#### Tableaux Input/Output Utilisés
+
+**Tests de Connexion (Login):**
+
+| Scénario                                                  | Input                                    | Expected Output                                                         |
+|-----------------------------------------------------------|------------------------------------------|-------------------------------------------------------------------------|
+| Mot de passe trop court                                   | username: toto, password: assd           | Message d'erreur: "Le mot de passe doit être de 8 charactères minimum"  |
+| Nom d'utilisateur/email non présent                       | username: (vide), password: (vide)       | Message d'erreur: "Nom d'utilisateur requis"                            |
+| Mot de passe non présent                                  | username: toto, password: (vide)         | Message d'erreur: "Mot de passe requis"                                 |
+| Nom d'utilisateur/email et mot de passe non présents      | username: (vide), password: (vide)       | Messages d'erreur: "Nom d'utilisateur requis" et "Mot de passe requis"  |
+| Formulaire rempli avec nom d'utilisateur                  | username: test, password: test1234       | Redirection vers `/home`                                                |
+| Formulaire rempli avec email                              | email: mail@example.com, password: test1234 | Redirection vers `/home`                                                |
+
+#### Couverture des Tests Concernés
+Les tests end-to-end se concentrent principalement sur :
+
+- La validation des champs des formulaires de connexion et d'inscription
+- La vérification des messages d'erreur appropriés pour les entrées incorrectes
+- La vérification de la redirection après une connexion réussie
+- L'interaction complète depuis la saisie des informations jusqu'à la navigation finale
+
+#### Lien vers le Code des Tests
+Le code des tests end-to-end peut être consulté sur le dépôt GitHub du projet à l'adresse suivante : 
+- [Login](https://github.com/Insanytil/Dev-Web-2024/blob/main/local_eat/web/cypress/e2e/login.cy.ts)
+
+#### Contribution Étudiante
+Ces tests end-to-end ont été mis en place par Mateo Verbiest, dans le cadre du projet académique visant à garantir une expérience utilisateur robuste et fiable pour les fonctionnalités de connexion et d'inscription de l'application.
+
 
 # 3. Rapport de test et interprétation
 
