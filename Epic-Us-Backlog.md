@@ -149,6 +149,7 @@ Fournir également avant d'implémenter :
 
 ## US4 : En tant que producteur, je souhaite pouvoir m'ajouter des produits dans ma compagnie pour les mettre à disposition des utilisateurs
 
+- **Vidéo d'explication** : https://www.youtube.com/watch?v=UZZf9CuebZg
 - **Lien vers l'épic** : [gestion des produits de la compagnie](https://github.com/Insanytil/Dev-Web-2024/wiki/Epic-Us-Backlog#22-gestion-des-produits-de-la-compagnie)
 - **Code unique** : US4
 - **Valeur pour le client** :  Permet aux producteurs au sein d'une compagnie de mettre à disposition pour les utilisateurs sur le site, des produits avec une certaine quantité et un certain prix
