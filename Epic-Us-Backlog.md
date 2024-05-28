@@ -112,3 +112,5 @@ Fournir également avant d'implémenter :
   - Les informations de réinitialisation sont envoyées à l'API via une requête HTTP POST.
   - L'API envoie un e-mail de réinitialisation à l'adresse saisie, contenant un lien sécurisé pour choisir un nouveau mot de passe.
   - Le lien de réinitialisation redirige l'utilisateur vers la page de modification de mot de passe.
+
+## US4 : E
