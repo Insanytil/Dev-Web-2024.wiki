@@ -36,7 +36,9 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 * [US3 : En tant qu'utilisateur, je souhaite pouvoir réinitialiser mon mot de passe depuis la page web si je l'oublie](https://github.com/Insanytil/Dev-Web-2024/wiki/Epic-Us-Backlog#us3--en-tant-quutilisateur-je-souhaite-pouvoir-r%C3%A9initialiser-mon-mot-de-passe-depuis-la-page-web-si-je-loublie)
 
 
+## Vleminckx Sébastien
 
+* [US1 : En tant que producteur, je souhaite pouvoir m'ajouter des produits dans ma compagnie pour les mettre à disposition des utilisateurs]
 
 
 
