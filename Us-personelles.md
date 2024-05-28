@@ -38,7 +38,7 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 
 ## Vleminckx Sébastien
 
-* [US1 : En tant que producteur, je souhaite pouvoir m'ajouter des produits dans ma compagnie pour les mettre à disposition des utilisateurs]
+* [US1 : En tant que producteur, je souhaite pouvoir m'ajouter des produits dans ma compagnie pour les mettre à disposition des utilisateurs](https://github.com/Insanytil/Dev-Web-2024/wiki/Epic-Us-Backlog#us1--en-tant-quutilisateur-je-souhaite-pouvoir-minscrire-depuis-la-page-web-afin-dacc%C3%A9der-%C3%A0-lapplication)
 
 
 
