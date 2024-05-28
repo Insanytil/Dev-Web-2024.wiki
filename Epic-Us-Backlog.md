@@ -54,6 +54,40 @@ En tant qu'utilisateur de l'application "local eat", je veux pouvoir m'authentif
 - Les données d'authentification sont stockées de manière sécurisée dans la base de données MySQL.
 - Les fonctionnalités supplémentaires pour les comptes producteurs sont correctement intégrées et fonctionnelles.
 
+## 2.2 Gestion des produits de la compagnie
+
+### 2.1.1 Description
+
+En tant que producteur de l'application "local eat", je veux pouvoir accéder aux produits de ma compagnie afin de mieux gérer les stocks, le prix et le développement de ma compagnie
+
+### 2.1.2 Tâches incluses
+
+#### 1. Mise en place de la création d'une compagnie
+- Créer un encadré avec un boutons pour afficher le formulaire de création de compagnie
+- Développer un formulaire pour permettre aux producteur de crée leur propre compagnie
+
+#### 2. Mise en place de la possibilité de quitter ou de rejoindre la ou une compagnie
+- Ajout des boutons rejoindre compagnie et quitter compagnie
+- Le bouton rejoindre compagnie permet de donner accès à un formulaire qui permet de saisir un nom de compagnie et un mot de passe pour rejoindre la compagnie
+- Le bouton quitter la compagnie récupère la compagnie actuelle et supprime le producteur de celle-ci
+
+#### 3. Développement de la base de donnée permettant de stocker une grande quantité de produit et de catégories
+- Mise en place des différentes tables dans la base de donnée telle que la table catégories, la table produits, la table catalog_details
+- Ajout des données pour les catégories et les produits (pour catégorie, nous avons ID, name, description) (pour produit, nous avons ID, name, category_id, description, picture)
+
+#### 4. Développement de l'interface "Ajouter un produit"
+- Mise en place d'un encadré avec une image + ou l'on peut cliquer dessus pour afficher un formulaire d'ajout de produit
+- Mise en place d'un formulaire contenant un SELECT avec les catégories ainsi qu'un SELECT avec les produits + un input quantité + un input prix
+
+#### 5. Affichage des produits précédemment ajouté et stockage des informations dans la base de donnée
+- Lors le producteur clique sur ajouter ce produit après avoir rempli les différentes fonctionnalités du formulaire, le produit ajouté s'affichera à coté avec un image, un nom, une description,...
+
+
+### 2.1.3 Critères d'acceptation
+- Il est possible de rejoindre ou crée un compagnie que si on est producteur
+- Les produits sont correctement ajouté à la base de donnée et sont toujours en lien avec une compagnie
+- Les producteurs ont toujours un affiche des différents produits qu'ils possèdent dans la compagnie
+- Le produit s'ajoute bien et il n'est pas possible de faire de doublon avec le même produit.
 
 # 3. User Stories
 
