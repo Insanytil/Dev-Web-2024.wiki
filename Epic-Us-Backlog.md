@@ -113,4 +113,17 @@ Fournir également avant d'implémenter :
   - L'API envoie un e-mail de réinitialisation à l'adresse saisie, contenant un lien sécurisé pour choisir un nouveau mot de passe.
   - Le lien de réinitialisation redirige l'utilisateur vers la page de modification de mot de passe.
 
-## US4 : E
+## US4 : En tant que producteur, je souhaite pouvoir m'ajouter des produits dans ma compagnie pour les mettre à disposition des utilisateurs
+
+- **Lien vers l'épic** : 
+- **Code unique** : US4
+- **Valeur pour le client** :  Permet aux producteurs au sein d'une compagnie de mettre à disposition pour les utilisateurs sur le site, des produits avec une certaine quantité et un certain prix
+- **Description** : Le producteur peut accéder à son profil, et lorsqu'un compagnie est crée ou rejointe, celui ci peut voir les produits de sa compagnie et en ajouter grâce à un encadré (form), cet encadré contient un SELECT qui récupére les catégories de la table catégorie en backend et un autre SELECT qui récupère les produits de la table produits en fonction de la catégorie sélectionnée auparavant. 
+Le producteur peut par la suite saisir un prix et une quantité et ajouter son produit.
+Ce produit s'affichera par la suite a coté avec toutes les informations récupérée du backend (image du produit, nom, description, quantité, prix)
+
+- **Critères d'acceptation** :
+  - Le producteur ne peut pas ajouter de produit si il n'est pas dans une compagnie
+  - Le producteur doit saisir un prix et une quantité
+  - Les informations du produit sont envoyé à l'API pour être ajouté à la base de donnée
+  - Le producteur voit les produits qu'il a ajouté instantanément
