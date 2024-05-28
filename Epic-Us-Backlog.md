@@ -149,7 +149,7 @@ Fournir également avant d'implémenter :
 
 ## US4 : En tant que producteur, je souhaite pouvoir m'ajouter des produits dans ma compagnie pour les mettre à disposition des utilisateurs
 
-- **Lien vers l'épic** : 
+- **Lien vers l'épic** : [gestion des produits de la compagnie](https://github.com/Insanytil/Dev-Web-2024/wiki/Epic-Us-Backlog#22-gestion-des-produits-de-la-compagnie)
 - **Code unique** : US4
 - **Valeur pour le client** :  Permet aux producteurs au sein d'une compagnie de mettre à disposition pour les utilisateurs sur le site, des produits avec une certaine quantité et un certain prix
 - **Description** : Le producteur peut accéder à son profil, et lorsqu'un compagnie est crée ou rejointe, celui ci peut voir les produits de sa compagnie et en ajouter grâce à un encadré (form), cet encadré contient un SELECT qui récupére les catégories de la table catégorie en backend et un autre SELECT qui récupère les produits de la table produits en fonction de la catégorie sélectionnée auparavant. 
