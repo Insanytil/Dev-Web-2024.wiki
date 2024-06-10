@@ -17,8 +17,8 @@ L'objectif ici n'est pas de proposer une plateforme d'e-commerce mais surtout de
   
 ## Technologies choisies
 
-* Backend : Angular
-* Frontend : Go
+* Backend : Go (Framework Gin)
+* Frontend : Angular
 * DB : MySQL
 * ... 
 
